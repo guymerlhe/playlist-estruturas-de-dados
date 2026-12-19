@@ -40,10 +40,6 @@ A análise completa (melhor, médio e pior caso, com justificativas) está no re
 
 ## Como executar
 
-**No Google Colab:** copie o conteúdo de `playlist.py` para uma célula e execute. As opções do menu são digitadas na caixa de texto que aparece abaixo da célula.
-
-**No computador:**
-
 ```bash
 python playlist.py
 ```
